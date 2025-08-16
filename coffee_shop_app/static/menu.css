@@ -1,0 +1,109 @@
+/* General styles for the menu page */
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background: linear-gradient(120deg, #f8e7d7 0%, #e0c9b6 100%);
+    margin: 0;
+    padding: 0;
+}
+
+.menu-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(141,103,72,0.18);
+    padding: 40px 0;
+    background: rgba(255,255,255,0.95);
+}
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 3.5em;
+    color: #8d6748;
+    background: rgba(141,103,72,0.1);
+    border-radius: 12px;
+    padding: 16px 0;
+    margin-bottom: 40px;
+    box-shadow: 0 2px 8px #e0c9b6;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.coffee-list-row {
+    display: flex;
+    gap: 32px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 32px;
+}
+
+.coffee-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(141,103,72,0.18);
+    width: 320px;
+    padding: 28px 20px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: box-shadow 0.2s, transform 0.2s;
+    border: 2px solid #e0c9b6;
+    margin-bottom: 32px;
+}
+
+.coffee-card:hover {
+    box-shadow: 0 8px 32px rgba(141,103,72,0.28);
+    transform: translateY(-8px) scale(1.03);
+}
+
+.coffee-img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    box-shadow: 0 4px 16px #e0c9b6;
+}
+
+.coffee-name {
+    font-size: 1.7em;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #8d6748;
+    font-family: 'Pacifico', cursive;
+    text-shadow: 1px 1px 4px #e0c9b6;
+}
+
+.coffee-price {
+    color: #b12704;
+    font-size: 1.3em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-family: 'Roboto', Arial, sans-serif;
+}
+
+.coffee-desc {
+    color: #555;
+    font-size: 1.1em;
+    margin-bottom: 12px;
+    text-align: center;
+    font-family: 'Roboto', Arial, sans-serif;
+}
+
+.buy-btn {
+    background: linear-gradient(90deg,#8d6748,#b12704);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 32px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(141,103,72,0.18);
+    transition: background 0.2s, transform 0.2s;
+    margin-top: 16px;
+}
+
+.buy-btn:hover {
+    background: linear-gradient(90deg,#b12704,#8d6748);
+    transform: scale(1.07);
+}
